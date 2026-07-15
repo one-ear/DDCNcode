@@ -1,0 +1,1055 @@
+[ Thu Jun 11 09:56:16 2026 ] using warm up, epoch: 0
+[ Thu Jun 11 09:56:16 2026 ] Parameters:
+{'work_dir': '/output/egait_runs/work_diff_combine_fagg/fagg_att_cascade_st', 'model_saved_name': '/output/egait_runs/runs_diff_combine_fagg/fagg_att_cascade_st', 'config': 'BPM-GCN-master/config/EGait_journal/train_diff_combine_double_score_fagg.yaml', 'phase': 'train', 'save_score': True, 'temperature': 1.0, 'seed': 4, 'log_interval': 100, 'save_interval': 2, 'eval_interval': 5, 'print_log': True, 'show_topk': [1, 2], 'feeder': 'feeders.feeder_same_combine.Feeder', 'num_worker': 20, 'train_feeder_args': {'random_choose': True, 'random_move': True, 'window_size': 48, 'data_p_path': 'BPM-GCN-master/train_joint.npy', 'data_m_path': 'BPM-GCN-master/train_movement.npy', 'label_path': 'BPM-GCN-master/train_label.pkl', 'feature_path': 'BPM-GCN-master/train_affective.npy', 'debug': False, 'normalization': False}, 'test_feeder_args': {'data_p_path': 'BPM-GCN-master/test_joint.npy', 'data_m_path': 'BPM-GCN-master/test_movement.npy', 'label_path': 'BPM-GCN-master/test_label.pkl', 'feature_path': 'BPM-GCN-master/test_affective.npy', 'normalization': False}, 'train_ratio': 0.9, 'val_ratio': 0.0, 'test_ratio': 0.1, 'model': 'model.agcn_diff_combine_score_fagg.Model', 'model_args': {'num_class': 4, 'num_constraints': 31, 'num_point': 16, 'in_channels_p': 3, 'in_channels_m': 8, 'graph': 'graph.EGait.Graph', 'graph_args': {'labeling_mode': 'spatial'}}, 'weights': None, 'ignore_weights': [], 'base_lr': 0.075, 'step': [25, 50, 75], 'device': [1], 'optimizer': 'SGD', 'nesterov': True, 'batch_size': 32, 'test_batch_size': 218, 'start_epoch': 0, 'num_epoch': 175, 'weight_decay': 0.001, 'save_model': True, 'only_train_part': False, 'only_train_epoch': 0, 'warm_up_epoch': 0, 'visualization_interval': 4, 'save_visualizations': True}
+
+[ Thu Jun 11 09:56:16 2026 ] Training epoch: 1
+[ Thu Jun 11 09:57:44 2026 ] 	Mean training loss: 15.2633.
+[ Thu Jun 11 09:57:44 2026 ] 	Time consumption: [Data]16%, [Network]83%
+[ Thu Jun 11 09:57:44 2026 ] Eval epoch: 1
+[ Thu Jun 11 09:57:51 2026 ] 	Mean test loss of 1 batches: 1.1022588014602661.
+[ Thu Jun 11 09:57:51 2026 ] Best acc: 59.17%
+[ Thu Jun 11 09:57:51 2026 ] Training epoch: 2
+[ Thu Jun 11 09:58:38 2026 ] 	Mean training loss: 5.9354.
+[ Thu Jun 11 09:58:38 2026 ] 	Time consumption: [Data]15%, [Network]85%
+[ Thu Jun 11 09:58:38 2026 ] Eval epoch: 2
+[ Thu Jun 11 09:58:46 2026 ] 	Mean test loss of 1 batches: 1.2183865308761597.
+[ Thu Jun 11 09:58:46 2026 ] Best acc: 59.17%
+[ Thu Jun 11 09:58:46 2026 ] Training epoch: 3
+[ Thu Jun 11 09:59:31 2026 ] 	Mean training loss: 5.5213.
+[ Thu Jun 11 09:59:31 2026 ] 	Time consumption: [Data]15%, [Network]84%
+[ Thu Jun 11 09:59:31 2026 ] Eval epoch: 3
+[ Thu Jun 11 09:59:38 2026 ] 	Mean test loss of 1 batches: 1.0971031188964844.
+[ Thu Jun 11 09:59:38 2026 ] Best acc: 59.17%
+[ Thu Jun 11 09:59:38 2026 ] Training epoch: 4
+[ Thu Jun 11 10:00:24 2026 ] 	Mean training loss: 5.4757.
+[ Thu Jun 11 10:00:24 2026 ] 	Time consumption: [Data]15%, [Network]85%
+[ Thu Jun 11 10:00:24 2026 ] Eval epoch: 4
+[ Thu Jun 11 10:00:32 2026 ] 	Mean test loss of 1 batches: 1.0454246997833252.
+[ Thu Jun 11 10:00:32 2026 ] Best acc: 59.17%
+[ Thu Jun 11 10:00:32 2026 ] Training epoch: 5
+[ Thu Jun 11 10:01:19 2026 ] 	Mean training loss: 5.9178.
+[ Thu Jun 11 10:01:19 2026 ] 	Time consumption: [Data]16%, [Network]84%
+[ Thu Jun 11 10:01:19 2026 ] Eval epoch: 5
+[ Thu Jun 11 10:01:26 2026 ] 	Mean test loss of 1 batches: 0.9340949654579163.
+[ Thu Jun 11 10:01:26 2026 ] Best acc: 60.55%
+[ Thu Jun 11 10:01:26 2026 ] Training epoch: 6
+[ Thu Jun 11 10:02:13 2026 ] 	Mean training loss: 5.9391.
+[ Thu Jun 11 10:02:13 2026 ] 	Time consumption: [Data]14%, [Network]85%
+[ Thu Jun 11 10:02:13 2026 ] Eval epoch: 6
+[ Thu Jun 11 10:02:20 2026 ] 	Mean test loss of 1 batches: 0.8883808851242065.
+[ Thu Jun 11 10:02:20 2026 ] Best acc: 65.60%
+[ Thu Jun 11 10:02:20 2026 ] Training epoch: 7
+[ Thu Jun 11 10:03:07 2026 ] 	Mean training loss: 5.6474.
+[ Thu Jun 11 10:03:07 2026 ] 	Time consumption: [Data]16%, [Network]83%
+[ Thu Jun 11 10:03:07 2026 ] Eval epoch: 7
+[ Thu Jun 11 10:03:15 2026 ] 	Mean test loss of 1 batches: 1.0124653577804565.
+[ Thu Jun 11 10:03:15 2026 ] Best acc: 66.51%
+[ Thu Jun 11 10:03:15 2026 ] Training epoch: 8
+[ Thu Jun 11 10:04:01 2026 ] 	Mean training loss: 5.3827.
+[ Thu Jun 11 10:04:01 2026 ] 	Time consumption: [Data]16%, [Network]84%
+[ Thu Jun 11 10:04:01 2026 ] Eval epoch: 8
+[ Thu Jun 11 10:04:09 2026 ] 	Mean test loss of 1 batches: 0.695543110370636.
+[ Thu Jun 11 10:04:09 2026 ] Best acc: 71.56%
+[ Thu Jun 11 10:04:09 2026 ] Training epoch: 9
+[ Thu Jun 11 10:04:56 2026 ] 	Mean training loss: 5.0756.
+[ Thu Jun 11 10:04:56 2026 ] 	Time consumption: [Data]15%, [Network]85%
+[ Thu Jun 11 10:04:56 2026 ] Eval epoch: 9
+[ Thu Jun 11 10:05:03 2026 ] 	Mean test loss of 1 batches: 0.5901104807853699.
+[ Thu Jun 11 10:05:03 2026 ] Best acc: 78.44%
+[ Thu Jun 11 10:05:03 2026 ] Training epoch: 10
+[ Thu Jun 11 10:05:50 2026 ] 	Mean training loss: 5.0051.
+[ Thu Jun 11 10:05:50 2026 ] 	Time consumption: [Data]16%, [Network]84%
+[ Thu Jun 11 10:05:50 2026 ] Eval epoch: 10
+[ Thu Jun 11 10:05:57 2026 ] 	Mean test loss of 1 batches: 0.5703093409538269.
+[ Thu Jun 11 10:05:57 2026 ] Best acc: 78.44%
+[ Thu Jun 11 10:05:57 2026 ] Training epoch: 11
+[ Thu Jun 11 10:07:23 2026 ] 	Mean training loss: 5.1033.
+[ Thu Jun 11 10:07:23 2026 ] 	Time consumption: [Data]15%, [Network]85%
+[ Thu Jun 11 10:07:23 2026 ] Eval epoch: 11
+[ Thu Jun 11 10:07:30 2026 ] 	Mean test loss of 1 batches: 0.5611612796783447.
+[ Thu Jun 11 10:07:30 2026 ] Best acc: 78.44%
+[ Thu Jun 11 10:07:30 2026 ] Training epoch: 12
+[ Thu Jun 11 10:08:17 2026 ] 	Mean training loss: 4.6151.
+[ Thu Jun 11 10:08:17 2026 ] 	Time consumption: [Data]16%, [Network]84%
+[ Thu Jun 11 10:08:17 2026 ] Eval epoch: 12
+[ Thu Jun 11 10:08:24 2026 ] 	Mean test loss of 1 batches: 0.6172847747802734.
+[ Thu Jun 11 10:08:24 2026 ] Best acc: 78.44%
+[ Thu Jun 11 10:08:24 2026 ] Training epoch: 13
+[ Thu Jun 11 10:09:11 2026 ] 	Mean training loss: 4.6239.
+[ Thu Jun 11 10:09:11 2026 ] 	Time consumption: [Data]15%, [Network]85%
+[ Thu Jun 11 10:09:11 2026 ] Eval epoch: 13
+[ Thu Jun 11 10:09:18 2026 ] 	Mean test loss of 1 batches: 0.46555206179618835.
+[ Thu Jun 11 10:09:18 2026 ] Best acc: 81.65%
+[ Thu Jun 11 10:09:18 2026 ] Training epoch: 14
+[ Thu Jun 11 10:10:05 2026 ] 	Mean training loss: 4.5422.
+[ Thu Jun 11 10:10:05 2026 ] 	Time consumption: [Data]16%, [Network]84%
+[ Thu Jun 11 10:10:05 2026 ] Eval epoch: 14
+[ Thu Jun 11 10:10:12 2026 ] 	Mean test loss of 1 batches: 0.6991755366325378.
+[ Thu Jun 11 10:10:12 2026 ] Best acc: 81.65%
+[ Thu Jun 11 10:10:12 2026 ] Training epoch: 15
+[ Thu Jun 11 10:10:59 2026 ] 	Mean training loss: 4.6229.
+[ Thu Jun 11 10:10:59 2026 ] 	Time consumption: [Data]17%, [Network]83%
+[ Thu Jun 11 10:10:59 2026 ] Eval epoch: 15
+[ Thu Jun 11 10:11:06 2026 ] 	Mean test loss of 1 batches: 0.5201591849327087.
+[ Thu Jun 11 10:11:06 2026 ] Best acc: 81.65%
+[ Thu Jun 11 10:11:06 2026 ] Training epoch: 16
+[ Thu Jun 11 10:11:53 2026 ] 	Mean training loss: 4.5978.
+[ Thu Jun 11 10:11:53 2026 ] 	Time consumption: [Data]15%, [Network]84%
+[ Thu Jun 11 10:11:53 2026 ] Eval epoch: 16
+[ Thu Jun 11 10:12:01 2026 ] 	Mean test loss of 1 batches: 0.6023863554000854.
+[ Thu Jun 11 10:12:01 2026 ] Best acc: 81.65%
+[ Thu Jun 11 10:12:02 2026 ] Training epoch: 17
+[ Thu Jun 11 10:12:48 2026 ] 	Mean training loss: 4.5211.
+[ Thu Jun 11 10:12:48 2026 ] 	Time consumption: [Data]15%, [Network]85%
+[ Thu Jun 11 10:12:48 2026 ] Eval epoch: 17
+[ Thu Jun 11 10:12:56 2026 ] 	Mean test loss of 1 batches: 0.680318295955658.
+[ Thu Jun 11 10:12:56 2026 ] Best acc: 81.65%
+[ Thu Jun 11 10:12:56 2026 ] Training epoch: 18
+[ Thu Jun 11 10:13:43 2026 ] 	Mean training loss: 4.5125.
+[ Thu Jun 11 10:13:44 2026 ] 	Time consumption: [Data]18%, [Network]82%
+[ Thu Jun 11 10:13:44 2026 ] Eval epoch: 18
+[ Thu Jun 11 10:13:51 2026 ] 	Mean test loss of 1 batches: 0.5707101225852966.
+[ Thu Jun 11 10:13:51 2026 ] Best acc: 81.65%
+[ Thu Jun 11 10:13:51 2026 ] Training epoch: 19
+[ Thu Jun 11 10:14:38 2026 ] 	Mean training loss: 4.7001.
+[ Thu Jun 11 10:14:38 2026 ] 	Time consumption: [Data]14%, [Network]85%
+[ Thu Jun 11 10:14:38 2026 ] Eval epoch: 19
+[ Thu Jun 11 10:14:44 2026 ] 	Mean test loss of 1 batches: 0.4826277494430542.
+[ Thu Jun 11 10:14:44 2026 ] Best acc: 81.65%
+[ Thu Jun 11 10:14:44 2026 ] Training epoch: 20
+[ Thu Jun 11 10:15:30 2026 ] 	Mean training loss: 4.1211.
+[ Thu Jun 11 10:15:30 2026 ] 	Time consumption: [Data]15%, [Network]84%
+[ Thu Jun 11 10:15:30 2026 ] Eval epoch: 20
+[ Thu Jun 11 10:15:38 2026 ] 	Mean test loss of 1 batches: 0.4551270306110382.
+[ Thu Jun 11 10:15:38 2026 ] Best acc: 81.65%
+[ Thu Jun 11 10:15:38 2026 ] Training epoch: 21
+[ Thu Jun 11 10:17:05 2026 ] 	Mean training loss: 4.4077.
+[ Thu Jun 11 10:17:05 2026 ] 	Time consumption: [Data]16%, [Network]84%
+[ Thu Jun 11 10:17:06 2026 ] Eval epoch: 21
+[ Thu Jun 11 10:17:13 2026 ] 	Mean test loss of 1 batches: 0.4800242781639099.
+[ Thu Jun 11 10:17:13 2026 ] Best acc: 82.11%
+[ Thu Jun 11 10:17:13 2026 ] Training epoch: 22
+[ Thu Jun 11 10:18:01 2026 ] 	Mean training loss: 4.1101.
+[ Thu Jun 11 10:18:01 2026 ] 	Time consumption: [Data]16%, [Network]83%
+[ Thu Jun 11 10:18:01 2026 ] Eval epoch: 22
+[ Thu Jun 11 10:18:09 2026 ] 	Mean test loss of 1 batches: 0.4674952030181885.
+[ Thu Jun 11 10:18:09 2026 ] Best acc: 82.57%
+[ Thu Jun 11 10:18:09 2026 ] Training epoch: 23
+[ Thu Jun 11 10:18:55 2026 ] 	Mean training loss: 4.5985.
+[ Thu Jun 11 10:18:55 2026 ] 	Time consumption: [Data]14%, [Network]85%
+[ Thu Jun 11 10:18:55 2026 ] Eval epoch: 23
+[ Thu Jun 11 10:19:02 2026 ] 	Mean test loss of 1 batches: 0.4445647597312927.
+[ Thu Jun 11 10:19:02 2026 ] Best acc: 84.40%
+[ Thu Jun 11 10:19:02 2026 ] Training epoch: 24
+[ Thu Jun 11 10:19:49 2026 ] 	Mean training loss: 3.9025.
+[ Thu Jun 11 10:19:49 2026 ] 	Time consumption: [Data]16%, [Network]84%
+[ Thu Jun 11 10:19:49 2026 ] Eval epoch: 24
+[ Thu Jun 11 10:19:56 2026 ] 	Mean test loss of 1 batches: 0.52895587682724.
+[ Thu Jun 11 10:19:56 2026 ] Best acc: 84.40%
+[ Thu Jun 11 10:19:56 2026 ] Training epoch: 25
+[ Thu Jun 11 10:20:44 2026 ] 	Mean training loss: 4.7203.
+[ Thu Jun 11 10:20:44 2026 ] 	Time consumption: [Data]15%, [Network]84%
+[ Thu Jun 11 10:20:44 2026 ] Eval epoch: 25
+[ Thu Jun 11 10:20:52 2026 ] 	Mean test loss of 1 batches: 0.48847416043281555.
+[ Thu Jun 11 10:20:52 2026 ] Best acc: 84.40%
+[ Thu Jun 11 10:20:52 2026 ] Training epoch: 26
+[ Thu Jun 11 10:21:39 2026 ] 	Mean training loss: 4.3239.
+[ Thu Jun 11 10:21:39 2026 ] 	Time consumption: [Data]17%, [Network]82%
+[ Thu Jun 11 10:21:39 2026 ] Eval epoch: 26
+[ Thu Jun 11 10:21:46 2026 ] 	Mean test loss of 1 batches: 0.40470001101493835.
+[ Thu Jun 11 10:21:46 2026 ] Best acc: 84.40%
+[ Thu Jun 11 10:21:46 2026 ] Training epoch: 27
+[ Thu Jun 11 10:22:34 2026 ] 	Mean training loss: 4.0872.
+[ Thu Jun 11 10:22:34 2026 ] 	Time consumption: [Data]14%, [Network]85%
+[ Thu Jun 11 10:22:34 2026 ] Eval epoch: 27
+[ Thu Jun 11 10:22:41 2026 ] 	Mean test loss of 1 batches: 0.3952779471874237.
+[ Thu Jun 11 10:22:41 2026 ] Best acc: 85.78%
+[ Thu Jun 11 10:22:41 2026 ] Training epoch: 28
+[ Thu Jun 11 10:23:27 2026 ] 	Mean training loss: 3.4387.
+[ Thu Jun 11 10:23:27 2026 ] 	Time consumption: [Data]16%, [Network]84%
+[ Thu Jun 11 10:23:27 2026 ] Eval epoch: 28
+[ Thu Jun 11 10:23:34 2026 ] 	Mean test loss of 1 batches: 0.387591153383255.
+[ Thu Jun 11 10:23:34 2026 ] Best acc: 85.78%
+[ Thu Jun 11 10:23:34 2026 ] Training epoch: 29
+[ Thu Jun 11 10:24:21 2026 ] 	Mean training loss: 3.6134.
+[ Thu Jun 11 10:24:21 2026 ] 	Time consumption: [Data]15%, [Network]85%
+[ Thu Jun 11 10:24:21 2026 ] Eval epoch: 29
+[ Thu Jun 11 10:24:28 2026 ] 	Mean test loss of 1 batches: 0.35968396067619324.
+[ Thu Jun 11 10:24:28 2026 ] Best acc: 86.24%
+[ Thu Jun 11 10:24:28 2026 ] Training epoch: 30
+[ Thu Jun 11 10:25:15 2026 ] 	Mean training loss: 3.6690.
+[ Thu Jun 11 10:25:15 2026 ] 	Time consumption: [Data]15%, [Network]85%
+[ Thu Jun 11 10:25:15 2026 ] Eval epoch: 30
+[ Thu Jun 11 10:25:23 2026 ] 	Mean test loss of 1 batches: 0.3619603216648102.
+[ Thu Jun 11 10:25:23 2026 ] Best acc: 87.61%
+[ Thu Jun 11 10:25:23 2026 ] Training epoch: 31
+[ Thu Jun 11 10:26:50 2026 ] 	Mean training loss: 3.5720.
+[ Thu Jun 11 10:26:50 2026 ] 	Time consumption: [Data]15%, [Network]85%
+[ Thu Jun 11 10:26:50 2026 ] Eval epoch: 31
+[ Thu Jun 11 10:26:58 2026 ] 	Mean test loss of 1 batches: 0.3748094439506531.
+[ Thu Jun 11 10:26:58 2026 ] Best acc: 87.61%
+[ Thu Jun 11 10:26:58 2026 ] Training epoch: 32
+[ Thu Jun 11 10:27:45 2026 ] 	Mean training loss: 3.0774.
+[ Thu Jun 11 10:27:45 2026 ] 	Time consumption: [Data]16%, [Network]84%
+[ Thu Jun 11 10:27:45 2026 ] Eval epoch: 32
+[ Thu Jun 11 10:27:52 2026 ] 	Mean test loss of 1 batches: 0.35322967171669006.
+[ Thu Jun 11 10:27:52 2026 ] Best acc: 87.61%
+[ Thu Jun 11 10:27:52 2026 ] Training epoch: 33
+[ Thu Jun 11 10:28:38 2026 ] 	Mean training loss: 3.0190.
+[ Thu Jun 11 10:28:38 2026 ] 	Time consumption: [Data]14%, [Network]86%
+[ Thu Jun 11 10:28:38 2026 ] Eval epoch: 33
+[ Thu Jun 11 10:28:46 2026 ] 	Mean test loss of 1 batches: 0.363503098487854.
+[ Thu Jun 11 10:28:46 2026 ] Best acc: 87.61%
+[ Thu Jun 11 10:28:46 2026 ] Training epoch: 34
+[ Thu Jun 11 10:29:33 2026 ] 	Mean training loss: 3.7696.
+[ Thu Jun 11 10:29:33 2026 ] 	Time consumption: [Data]15%, [Network]85%
+[ Thu Jun 11 10:29:33 2026 ] Eval epoch: 34
+[ Thu Jun 11 10:29:40 2026 ] 	Mean test loss of 1 batches: 0.40111011266708374.
+[ Thu Jun 11 10:29:40 2026 ] Best acc: 87.61%
+[ Thu Jun 11 10:29:40 2026 ] Training epoch: 35
+[ Thu Jun 11 10:30:28 2026 ] 	Mean training loss: 3.7768.
+[ Thu Jun 11 10:30:28 2026 ] 	Time consumption: [Data]17%, [Network]83%
+[ Thu Jun 11 10:30:28 2026 ] Eval epoch: 35
+[ Thu Jun 11 10:30:35 2026 ] 	Mean test loss of 1 batches: 0.4174182713031769.
+[ Thu Jun 11 10:30:35 2026 ] Best acc: 87.61%
+[ Thu Jun 11 10:30:35 2026 ] Training epoch: 36
+[ Thu Jun 11 10:31:23 2026 ] 	Mean training loss: 3.7776.
+[ Thu Jun 11 10:31:23 2026 ] 	Time consumption: [Data]15%, [Network]85%
+[ Thu Jun 11 10:31:23 2026 ] Eval epoch: 36
+[ Thu Jun 11 10:31:30 2026 ] 	Mean test loss of 1 batches: 0.3846108019351959.
+[ Thu Jun 11 10:31:30 2026 ] Best acc: 87.61%
+[ Thu Jun 11 10:31:30 2026 ] Training epoch: 37
+[ Thu Jun 11 10:32:17 2026 ] 	Mean training loss: 3.2745.
+[ Thu Jun 11 10:32:17 2026 ] 	Time consumption: [Data]17%, [Network]83%
+[ Thu Jun 11 10:32:17 2026 ] Eval epoch: 37
+[ Thu Jun 11 10:32:25 2026 ] 	Mean test loss of 1 batches: 0.35738909244537354.
+[ Thu Jun 11 10:32:25 2026 ] Best acc: 87.61%
+[ Thu Jun 11 10:32:25 2026 ] Training epoch: 38
+[ Thu Jun 11 10:33:12 2026 ] 	Mean training loss: 3.5976.
+[ Thu Jun 11 10:33:12 2026 ] 	Time consumption: [Data]16%, [Network]84%
+[ Thu Jun 11 10:33:12 2026 ] Eval epoch: 38
+[ Thu Jun 11 10:33:19 2026 ] 	Mean test loss of 1 batches: 0.359345018863678.
+[ Thu Jun 11 10:33:19 2026 ] Best acc: 87.61%
+[ Thu Jun 11 10:33:19 2026 ] Training epoch: 39
+[ Thu Jun 11 10:34:06 2026 ] 	Mean training loss: 3.3322.
+[ Thu Jun 11 10:34:06 2026 ] 	Time consumption: [Data]15%, [Network]85%
+[ Thu Jun 11 10:34:06 2026 ] Eval epoch: 39
+[ Thu Jun 11 10:34:13 2026 ] 	Mean test loss of 1 batches: 0.3732217252254486.
+[ Thu Jun 11 10:34:14 2026 ] Best acc: 87.61%
+[ Thu Jun 11 10:34:14 2026 ] Training epoch: 40
+[ Thu Jun 11 10:35:01 2026 ] 	Mean training loss: 3.3267.
+[ Thu Jun 11 10:35:01 2026 ] 	Time consumption: [Data]16%, [Network]83%
+[ Thu Jun 11 10:35:01 2026 ] Eval epoch: 40
+[ Thu Jun 11 10:35:08 2026 ] 	Mean test loss of 1 batches: 0.36772921681404114.
+[ Thu Jun 11 10:35:08 2026 ] Best acc: 87.61%
+[ Thu Jun 11 10:35:08 2026 ] Training epoch: 41
+[ Thu Jun 11 10:36:36 2026 ] 	Mean training loss: 3.2878.
+[ Thu Jun 11 10:36:36 2026 ] 	Time consumption: [Data]16%, [Network]83%
+[ Thu Jun 11 10:36:36 2026 ] Eval epoch: 41
+[ Thu Jun 11 10:36:43 2026 ] 	Mean test loss of 1 batches: 0.35361528396606445.
+[ Thu Jun 11 10:36:43 2026 ] Best acc: 88.99%
+[ Thu Jun 11 10:36:43 2026 ] Training epoch: 42
+[ Thu Jun 11 10:37:30 2026 ] 	Mean training loss: 3.8047.
+[ Thu Jun 11 10:37:30 2026 ] 	Time consumption: [Data]16%, [Network]84%
+[ Thu Jun 11 10:37:30 2026 ] Eval epoch: 42
+[ Thu Jun 11 10:37:37 2026 ] 	Mean test loss of 1 batches: 0.3846234381198883.
+[ Thu Jun 11 10:37:37 2026 ] Best acc: 88.99%
+[ Thu Jun 11 10:37:37 2026 ] Training epoch: 43
+[ Thu Jun 11 10:38:24 2026 ] 	Mean training loss: 3.6661.
+[ Thu Jun 11 10:38:24 2026 ] 	Time consumption: [Data]15%, [Network]85%
+[ Thu Jun 11 10:38:24 2026 ] Eval epoch: 43
+[ Thu Jun 11 10:38:31 2026 ] 	Mean test loss of 1 batches: 0.3391202986240387.
+[ Thu Jun 11 10:38:31 2026 ] Best acc: 88.99%
+[ Thu Jun 11 10:38:31 2026 ] Training epoch: 44
+[ Thu Jun 11 10:39:18 2026 ] 	Mean training loss: 3.5591.
+[ Thu Jun 11 10:39:18 2026 ] 	Time consumption: [Data]14%, [Network]86%
+[ Thu Jun 11 10:39:18 2026 ] Eval epoch: 44
+[ Thu Jun 11 10:39:25 2026 ] 	Mean test loss of 1 batches: 0.44922229647636414.
+[ Thu Jun 11 10:39:25 2026 ] Best acc: 88.99%
+[ Thu Jun 11 10:39:25 2026 ] Training epoch: 45
+[ Thu Jun 11 10:40:12 2026 ] 	Mean training loss: 3.8308.
+[ Thu Jun 11 10:40:12 2026 ] 	Time consumption: [Data]16%, [Network]83%
+[ Thu Jun 11 10:40:12 2026 ] Eval epoch: 45
+[ Thu Jun 11 10:40:19 2026 ] 	Mean test loss of 1 batches: 0.3618788719177246.
+[ Thu Jun 11 10:40:19 2026 ] Best acc: 88.99%
+[ Thu Jun 11 10:40:19 2026 ] Training epoch: 46
+[ Thu Jun 11 10:41:06 2026 ] 	Mean training loss: 3.7390.
+[ Thu Jun 11 10:41:06 2026 ] 	Time consumption: [Data]14%, [Network]86%
+[ Thu Jun 11 10:41:06 2026 ] Eval epoch: 46
+[ Thu Jun 11 10:41:13 2026 ] 	Mean test loss of 1 batches: 0.3389718234539032.
+[ Thu Jun 11 10:41:13 2026 ] Best acc: 88.99%
+[ Thu Jun 11 10:41:13 2026 ] Training epoch: 47
+[ Thu Jun 11 10:42:00 2026 ] 	Mean training loss: 3.5948.
+[ Thu Jun 11 10:42:00 2026 ] 	Time consumption: [Data]16%, [Network]84%
+[ Thu Jun 11 10:42:00 2026 ] Eval epoch: 47
+[ Thu Jun 11 10:42:07 2026 ] 	Mean test loss of 1 batches: 0.36759793758392334.
+[ Thu Jun 11 10:42:07 2026 ] Best acc: 88.99%
+[ Thu Jun 11 10:42:07 2026 ] Training epoch: 48
+[ Thu Jun 11 10:42:54 2026 ] 	Mean training loss: 3.6548.
+[ Thu Jun 11 10:42:54 2026 ] 	Time consumption: [Data]15%, [Network]84%
+[ Thu Jun 11 10:42:54 2026 ] Eval epoch: 48
+[ Thu Jun 11 10:43:01 2026 ] 	Mean test loss of 1 batches: 0.3368125557899475.
+[ Thu Jun 11 10:43:01 2026 ] Best acc: 89.45%
+[ Thu Jun 11 10:43:01 2026 ] Training epoch: 49
+[ Thu Jun 11 10:43:48 2026 ] 	Mean training loss: 3.8494.
+[ Thu Jun 11 10:43:48 2026 ] 	Time consumption: [Data]16%, [Network]84%
+[ Thu Jun 11 10:43:48 2026 ] Eval epoch: 49
+[ Thu Jun 11 10:43:55 2026 ] 	Mean test loss of 1 batches: 0.3668566048145294.
+[ Thu Jun 11 10:43:55 2026 ] Best acc: 89.45%
+[ Thu Jun 11 10:43:55 2026 ] Training epoch: 50
+[ Thu Jun 11 10:44:42 2026 ] 	Mean training loss: 3.7765.
+[ Thu Jun 11 10:44:42 2026 ] 	Time consumption: [Data]15%, [Network]85%
+[ Thu Jun 11 10:44:42 2026 ] Eval epoch: 50
+[ Thu Jun 11 10:44:49 2026 ] 	Mean test loss of 1 batches: 0.3702375292778015.
+[ Thu Jun 11 10:44:49 2026 ] Best acc: 89.91%
+[ Thu Jun 11 10:44:49 2026 ] Training epoch: 51
+[ Thu Jun 11 10:46:13 2026 ] 	Mean training loss: 3.9455.
+[ Thu Jun 11 10:46:13 2026 ] 	Time consumption: [Data]15%, [Network]84%
+[ Thu Jun 11 10:46:13 2026 ] Eval epoch: 51
+[ Thu Jun 11 10:46:20 2026 ] 	Mean test loss of 1 batches: 0.3350248634815216.
+[ Thu Jun 11 10:46:20 2026 ] Best acc: 89.91%
+[ Thu Jun 11 10:46:20 2026 ] Training epoch: 52
+[ Thu Jun 11 10:47:08 2026 ] 	Mean training loss: 3.5141.
+[ Thu Jun 11 10:47:08 2026 ] 	Time consumption: [Data]14%, [Network]85%
+[ Thu Jun 11 10:47:08 2026 ] Eval epoch: 52
+[ Thu Jun 11 10:47:15 2026 ] 	Mean test loss of 1 batches: 0.34414002299308777.
+[ Thu Jun 11 10:47:15 2026 ] Best acc: 89.91%
+[ Thu Jun 11 10:47:15 2026 ] Training epoch: 53
+[ Thu Jun 11 10:48:03 2026 ] 	Mean training loss: 3.5207.
+[ Thu Jun 11 10:48:03 2026 ] 	Time consumption: [Data]16%, [Network]84%
+[ Thu Jun 11 10:48:03 2026 ] Eval epoch: 53
+[ Thu Jun 11 10:48:09 2026 ] 	Mean test loss of 1 batches: 0.33429309725761414.
+[ Thu Jun 11 10:48:09 2026 ] Best acc: 89.91%
+[ Thu Jun 11 10:48:09 2026 ] Training epoch: 54
+[ Thu Jun 11 10:48:57 2026 ] 	Mean training loss: 3.5370.
+[ Thu Jun 11 10:48:57 2026 ] 	Time consumption: [Data]15%, [Network]84%
+[ Thu Jun 11 10:48:57 2026 ] Eval epoch: 54
+[ Thu Jun 11 10:49:04 2026 ] 	Mean test loss of 1 batches: 0.33361923694610596.
+[ Thu Jun 11 10:49:04 2026 ] Best acc: 90.37%
+[ Thu Jun 11 10:49:04 2026 ] Training epoch: 55
+[ Thu Jun 11 10:49:52 2026 ] 	Mean training loss: 3.6444.
+[ Thu Jun 11 10:49:52 2026 ] 	Time consumption: [Data]16%, [Network]84%
+[ Thu Jun 11 10:49:52 2026 ] Eval epoch: 55
+[ Thu Jun 11 10:49:58 2026 ] 	Mean test loss of 1 batches: 0.3341161608695984.
+[ Thu Jun 11 10:49:58 2026 ] Best acc: 90.37%
+[ Thu Jun 11 10:49:58 2026 ] Training epoch: 56
+[ Thu Jun 11 10:50:46 2026 ] 	Mean training loss: 3.5980.
+[ Thu Jun 11 10:50:46 2026 ] 	Time consumption: [Data]16%, [Network]84%
+[ Thu Jun 11 10:50:46 2026 ] Eval epoch: 56
+[ Thu Jun 11 10:50:53 2026 ] 	Mean test loss of 1 batches: 0.328694224357605.
+[ Thu Jun 11 10:50:53 2026 ] Best acc: 90.37%
+[ Thu Jun 11 10:50:53 2026 ] Training epoch: 57
+[ Thu Jun 11 10:51:39 2026 ] 	Mean training loss: 3.6026.
+[ Thu Jun 11 10:51:40 2026 ] 	Time consumption: [Data]16%, [Network]84%
+[ Thu Jun 11 10:51:40 2026 ] Eval epoch: 57
+[ Thu Jun 11 10:51:47 2026 ] 	Mean test loss of 1 batches: 0.33796101808547974.
+[ Thu Jun 11 10:51:47 2026 ] Best acc: 90.37%
+[ Thu Jun 11 10:51:47 2026 ] Training epoch: 58
+[ Thu Jun 11 10:52:34 2026 ] 	Mean training loss: 3.4039.
+[ Thu Jun 11 10:52:34 2026 ] 	Time consumption: [Data]15%, [Network]85%
+[ Thu Jun 11 10:52:34 2026 ] Eval epoch: 58
+[ Thu Jun 11 10:52:41 2026 ] 	Mean test loss of 1 batches: 0.32827064394950867.
+[ Thu Jun 11 10:52:41 2026 ] Best acc: 90.37%
+[ Thu Jun 11 10:52:41 2026 ] Training epoch: 59
+[ Thu Jun 11 10:53:28 2026 ] 	Mean training loss: 3.5141.
+[ Thu Jun 11 10:53:28 2026 ] 	Time consumption: [Data]15%, [Network]84%
+[ Thu Jun 11 10:53:28 2026 ] Eval epoch: 59
+[ Thu Jun 11 10:53:36 2026 ] 	Mean test loss of 1 batches: 0.3310215473175049.
+[ Thu Jun 11 10:53:36 2026 ] Best acc: 90.37%
+[ Thu Jun 11 10:53:36 2026 ] Training epoch: 60
+[ Thu Jun 11 10:54:24 2026 ] 	Mean training loss: 3.4112.
+[ Thu Jun 11 10:54:24 2026 ] 	Time consumption: [Data]16%, [Network]83%
+[ Thu Jun 11 10:54:24 2026 ] Eval epoch: 60
+[ Thu Jun 11 10:54:32 2026 ] 	Mean test loss of 1 batches: 0.32853713631629944.
+[ Thu Jun 11 10:54:32 2026 ] Best acc: 90.83%
+[ Thu Jun 11 10:54:32 2026 ] Training epoch: 61
+[ Thu Jun 11 10:55:59 2026 ] 	Mean training loss: 3.5053.
+[ Thu Jun 11 10:55:59 2026 ] 	Time consumption: [Data]17%, [Network]82%
+[ Thu Jun 11 10:55:59 2026 ] Eval epoch: 61
+[ Thu Jun 11 10:56:05 2026 ] 	Mean test loss of 1 batches: 0.3268846869468689.
+[ Thu Jun 11 10:56:05 2026 ] Best acc: 90.83%
+[ Thu Jun 11 10:56:05 2026 ] Training epoch: 62
+[ Thu Jun 11 10:56:51 2026 ] 	Mean training loss: 3.2882.
+[ Thu Jun 11 10:56:51 2026 ] 	Time consumption: [Data]14%, [Network]85%
+[ Thu Jun 11 10:56:51 2026 ] Eval epoch: 62
+[ Thu Jun 11 10:56:59 2026 ] 	Mean test loss of 1 batches: 0.3254476487636566.
+[ Thu Jun 11 10:56:59 2026 ] Best acc: 90.83%
+[ Thu Jun 11 10:56:59 2026 ] Training epoch: 63
+[ Thu Jun 11 10:57:46 2026 ] 	Mean training loss: 3.5572.
+[ Thu Jun 11 10:57:47 2026 ] 	Time consumption: [Data]17%, [Network]83%
+[ Thu Jun 11 10:57:47 2026 ] Eval epoch: 63
+[ Thu Jun 11 10:57:54 2026 ] 	Mean test loss of 1 batches: 0.32984936237335205.
+[ Thu Jun 11 10:57:54 2026 ] Best acc: 90.83%
+[ Thu Jun 11 10:57:54 2026 ] Training epoch: 64
+[ Thu Jun 11 10:58:41 2026 ] 	Mean training loss: 3.5648.
+[ Thu Jun 11 10:58:41 2026 ] 	Time consumption: [Data]16%, [Network]84%
+[ Thu Jun 11 10:58:41 2026 ] Eval epoch: 64
+[ Thu Jun 11 10:58:49 2026 ] 	Mean test loss of 1 batches: 0.32348766922950745.
+[ Thu Jun 11 10:58:49 2026 ] Best acc: 90.83%
+[ Thu Jun 11 10:58:49 2026 ] Training epoch: 65
+[ Thu Jun 11 10:59:37 2026 ] 	Mean training loss: 3.5883.
+[ Thu Jun 11 10:59:37 2026 ] 	Time consumption: [Data]16%, [Network]84%
+[ Thu Jun 11 10:59:37 2026 ] Eval epoch: 65
+[ Thu Jun 11 10:59:43 2026 ] 	Mean test loss of 1 batches: 0.32584473490715027.
+[ Thu Jun 11 10:59:43 2026 ] Best acc: 90.83%
+[ Thu Jun 11 10:59:43 2026 ] Training epoch: 66
+[ Thu Jun 11 11:00:31 2026 ] 	Mean training loss: 3.8390.
+[ Thu Jun 11 11:00:31 2026 ] 	Time consumption: [Data]16%, [Network]83%
+[ Thu Jun 11 11:00:31 2026 ] Eval epoch: 66
+[ Thu Jun 11 11:00:38 2026 ] 	Mean test loss of 1 batches: 0.32680466771125793.
+[ Thu Jun 11 11:00:38 2026 ] Best acc: 90.83%
+[ Thu Jun 11 11:00:38 2026 ] Training epoch: 67
+[ Thu Jun 11 11:01:26 2026 ] 	Mean training loss: 3.9052.
+[ Thu Jun 11 11:01:26 2026 ] 	Time consumption: [Data]16%, [Network]83%
+[ Thu Jun 11 11:01:26 2026 ] Eval epoch: 67
+[ Thu Jun 11 11:01:33 2026 ] 	Mean test loss of 1 batches: 0.32914939522743225.
+[ Thu Jun 11 11:01:33 2026 ] Best acc: 90.83%
+[ Thu Jun 11 11:01:33 2026 ] Training epoch: 68
+[ Thu Jun 11 11:02:20 2026 ] 	Mean training loss: 3.8265.
+[ Thu Jun 11 11:02:20 2026 ] 	Time consumption: [Data]15%, [Network]84%
+[ Thu Jun 11 11:02:20 2026 ] Eval epoch: 68
+[ Thu Jun 11 11:02:27 2026 ] 	Mean test loss of 1 batches: 0.3249349594116211.
+[ Thu Jun 11 11:02:27 2026 ] Best acc: 90.83%
+[ Thu Jun 11 11:02:27 2026 ] Training epoch: 69
+[ Thu Jun 11 11:03:14 2026 ] 	Mean training loss: 3.8218.
+[ Thu Jun 11 11:03:14 2026 ] 	Time consumption: [Data]15%, [Network]85%
+[ Thu Jun 11 11:03:14 2026 ] Eval epoch: 69
+[ Thu Jun 11 11:03:21 2026 ] 	Mean test loss of 1 batches: 0.3328511714935303.
+[ Thu Jun 11 11:03:21 2026 ] Best acc: 90.83%
+[ Thu Jun 11 11:03:21 2026 ] Training epoch: 70
+[ Thu Jun 11 11:04:08 2026 ] 	Mean training loss: 3.6890.
+[ Thu Jun 11 11:04:08 2026 ] 	Time consumption: [Data]16%, [Network]84%
+[ Thu Jun 11 11:04:08 2026 ] Eval epoch: 70
+[ Thu Jun 11 11:04:14 2026 ] 	Mean test loss of 1 batches: 0.328659325838089.
+[ Thu Jun 11 11:04:14 2026 ] Best acc: 90.83%
+[ Thu Jun 11 11:04:14 2026 ] Training epoch: 71
+[ Thu Jun 11 11:05:40 2026 ] 	Mean training loss: 3.7054.
+[ Thu Jun 11 11:05:40 2026 ] 	Time consumption: [Data]16%, [Network]84%
+[ Thu Jun 11 11:05:40 2026 ] Eval epoch: 71
+[ Thu Jun 11 11:05:47 2026 ] 	Mean test loss of 1 batches: 0.335840106010437.
+[ Thu Jun 11 11:05:47 2026 ] Best acc: 90.83%
+[ Thu Jun 11 11:05:47 2026 ] Training epoch: 72
+[ Thu Jun 11 11:06:34 2026 ] 	Mean training loss: 3.5745.
+[ Thu Jun 11 11:06:34 2026 ] 	Time consumption: [Data]14%, [Network]85%
+[ Thu Jun 11 11:06:34 2026 ] Eval epoch: 72
+[ Thu Jun 11 11:06:41 2026 ] 	Mean test loss of 1 batches: 0.3258008658885956.
+[ Thu Jun 11 11:06:41 2026 ] Best acc: 90.83%
+[ Thu Jun 11 11:06:41 2026 ] Training epoch: 73
+[ Thu Jun 11 11:07:27 2026 ] 	Mean training loss: 3.4475.
+[ Thu Jun 11 11:07:28 2026 ] 	Time consumption: [Data]14%, [Network]86%
+[ Thu Jun 11 11:07:28 2026 ] Eval epoch: 73
+[ Thu Jun 11 11:07:35 2026 ] 	Mean test loss of 1 batches: 0.33308297395706177.
+[ Thu Jun 11 11:07:35 2026 ] Best acc: 90.83%
+[ Thu Jun 11 11:07:35 2026 ] Training epoch: 74
+[ Thu Jun 11 11:08:22 2026 ] 	Mean training loss: 3.7524.
+[ Thu Jun 11 11:08:22 2026 ] 	Time consumption: [Data]15%, [Network]84%
+[ Thu Jun 11 11:08:22 2026 ] Eval epoch: 74
+[ Thu Jun 11 11:08:29 2026 ] 	Mean test loss of 1 batches: 0.327019602060318.
+[ Thu Jun 11 11:08:29 2026 ] Best acc: 90.83%
+[ Thu Jun 11 11:08:29 2026 ] Training epoch: 75
+[ Thu Jun 11 11:09:16 2026 ] 	Mean training loss: 3.7419.
+[ Thu Jun 11 11:09:16 2026 ] 	Time consumption: [Data]16%, [Network]84%
+[ Thu Jun 11 11:09:16 2026 ] Eval epoch: 75
+[ Thu Jun 11 11:09:23 2026 ] 	Mean test loss of 1 batches: 0.32581618428230286.
+[ Thu Jun 11 11:09:23 2026 ] Best acc: 90.83%
+[ Thu Jun 11 11:09:23 2026 ] Training epoch: 76
+[ Thu Jun 11 11:10:10 2026 ] 	Mean training loss: 3.7939.
+[ Thu Jun 11 11:10:10 2026 ] 	Time consumption: [Data]16%, [Network]84%
+[ Thu Jun 11 11:10:10 2026 ] Eval epoch: 76
+[ Thu Jun 11 11:10:17 2026 ] 	Mean test loss of 1 batches: 0.32487866282463074.
+[ Thu Jun 11 11:10:17 2026 ] Best acc: 90.83%
+[ Thu Jun 11 11:10:17 2026 ] Training epoch: 77
+[ Thu Jun 11 11:11:05 2026 ] 	Mean training loss: 3.6264.
+[ Thu Jun 11 11:11:05 2026 ] 	Time consumption: [Data]16%, [Network]84%
+[ Thu Jun 11 11:11:05 2026 ] Eval epoch: 77
+[ Thu Jun 11 11:11:12 2026 ] 	Mean test loss of 1 batches: 0.33000725507736206.
+[ Thu Jun 11 11:11:12 2026 ] Best acc: 90.83%
+[ Thu Jun 11 11:11:12 2026 ] Training epoch: 78
+[ Thu Jun 11 11:12:00 2026 ] 	Mean training loss: 3.4954.
+[ Thu Jun 11 11:12:00 2026 ] 	Time consumption: [Data]17%, [Network]83%
+[ Thu Jun 11 11:12:00 2026 ] Eval epoch: 78
+[ Thu Jun 11 11:12:07 2026 ] 	Mean test loss of 1 batches: 0.32674965262413025.
+[ Thu Jun 11 11:12:07 2026 ] Best acc: 90.83%
+[ Thu Jun 11 11:12:07 2026 ] Training epoch: 79
+[ Thu Jun 11 11:12:54 2026 ] 	Mean training loss: 3.6511.
+[ Thu Jun 11 11:12:54 2026 ] 	Time consumption: [Data]15%, [Network]84%
+[ Thu Jun 11 11:12:54 2026 ] Eval epoch: 79
+[ Thu Jun 11 11:13:01 2026 ] 	Mean test loss of 1 batches: 0.33000025153160095.
+[ Thu Jun 11 11:13:01 2026 ] Best acc: 90.83%
+[ Thu Jun 11 11:13:01 2026 ] Training epoch: 80
+[ Thu Jun 11 11:13:48 2026 ] 	Mean training loss: 3.7603.
+[ Thu Jun 11 11:13:48 2026 ] 	Time consumption: [Data]13%, [Network]86%
+[ Thu Jun 11 11:13:48 2026 ] Eval epoch: 80
+[ Thu Jun 11 11:13:54 2026 ] 	Mean test loss of 1 batches: 0.32297390699386597.
+[ Thu Jun 11 11:13:54 2026 ] Best acc: 90.83%
+[ Thu Jun 11 11:13:54 2026 ] Training epoch: 81
+[ Thu Jun 11 11:15:23 2026 ] 	Mean training loss: 3.5746.
+[ Thu Jun 11 11:15:23 2026 ] 	Time consumption: [Data]16%, [Network]84%
+[ Thu Jun 11 11:15:23 2026 ] Eval epoch: 81
+[ Thu Jun 11 11:15:30 2026 ] 	Mean test loss of 1 batches: 0.33386415243148804.
+[ Thu Jun 11 11:15:30 2026 ] Best acc: 90.83%
+[ Thu Jun 11 11:15:30 2026 ] Training epoch: 82
+[ Thu Jun 11 11:16:18 2026 ] 	Mean training loss: 3.6846.
+[ Thu Jun 11 11:16:18 2026 ] 	Time consumption: [Data]16%, [Network]84%
+[ Thu Jun 11 11:16:18 2026 ] Eval epoch: 82
+[ Thu Jun 11 11:16:25 2026 ] 	Mean test loss of 1 batches: 0.32098156213760376.
+[ Thu Jun 11 11:16:25 2026 ] Best acc: 90.83%
+[ Thu Jun 11 11:16:25 2026 ] Training epoch: 83
+[ Thu Jun 11 11:17:13 2026 ] 	Mean training loss: 3.5526.
+[ Thu Jun 11 11:17:13 2026 ] 	Time consumption: [Data]14%, [Network]85%
+[ Thu Jun 11 11:17:13 2026 ] Eval epoch: 83
+[ Thu Jun 11 11:17:20 2026 ] 	Mean test loss of 1 batches: 0.3241341710090637.
+[ Thu Jun 11 11:17:20 2026 ] Best acc: 90.83%
+[ Thu Jun 11 11:17:20 2026 ] Training epoch: 84
+[ Thu Jun 11 11:18:08 2026 ] 	Mean training loss: 3.3047.
+[ Thu Jun 11 11:18:08 2026 ] 	Time consumption: [Data]15%, [Network]84%
+[ Thu Jun 11 11:18:08 2026 ] Eval epoch: 84
+[ Thu Jun 11 11:18:15 2026 ] 	Mean test loss of 1 batches: 0.3220020830631256.
+[ Thu Jun 11 11:18:15 2026 ] Best acc: 90.83%
+[ Thu Jun 11 11:18:15 2026 ] Training epoch: 85
+[ Thu Jun 11 11:19:03 2026 ] 	Mean training loss: 3.6693.
+[ Thu Jun 11 11:19:03 2026 ] 	Time consumption: [Data]16%, [Network]84%
+[ Thu Jun 11 11:19:03 2026 ] Eval epoch: 85
+[ Thu Jun 11 11:19:11 2026 ] 	Mean test loss of 1 batches: 0.325782835483551.
+[ Thu Jun 11 11:19:11 2026 ] Best acc: 90.83%
+[ Thu Jun 11 11:19:11 2026 ] Training epoch: 86
+[ Thu Jun 11 11:19:59 2026 ] 	Mean training loss: 3.5422.
+[ Thu Jun 11 11:19:59 2026 ] 	Time consumption: [Data]16%, [Network]83%
+[ Thu Jun 11 11:19:59 2026 ] Eval epoch: 86
+[ Thu Jun 11 11:20:06 2026 ] 	Mean test loss of 1 batches: 0.3287604749202728.
+[ Thu Jun 11 11:20:06 2026 ] Best acc: 90.83%
+[ Thu Jun 11 11:20:06 2026 ] Training epoch: 87
+[ Thu Jun 11 11:20:54 2026 ] 	Mean training loss: 3.5780.
+[ Thu Jun 11 11:20:54 2026 ] 	Time consumption: [Data]15%, [Network]84%
+[ Thu Jun 11 11:20:54 2026 ] Eval epoch: 87
+[ Thu Jun 11 11:21:01 2026 ] 	Mean test loss of 1 batches: 0.3243831694126129.
+[ Thu Jun 11 11:21:01 2026 ] Best acc: 90.83%
+[ Thu Jun 11 11:21:01 2026 ] Training epoch: 88
+[ Thu Jun 11 11:21:49 2026 ] 	Mean training loss: 3.7660.
+[ Thu Jun 11 11:21:49 2026 ] 	Time consumption: [Data]15%, [Network]85%
+[ Thu Jun 11 11:21:49 2026 ] Eval epoch: 88
+[ Thu Jun 11 11:21:55 2026 ] 	Mean test loss of 1 batches: 0.3282603323459625.
+[ Thu Jun 11 11:21:55 2026 ] Best acc: 90.83%
+[ Thu Jun 11 11:21:55 2026 ] Training epoch: 89
+[ Thu Jun 11 11:22:43 2026 ] 	Mean training loss: 3.6769.
+[ Thu Jun 11 11:22:43 2026 ] 	Time consumption: [Data]14%, [Network]85%
+[ Thu Jun 11 11:22:43 2026 ] Eval epoch: 89
+[ Thu Jun 11 11:22:50 2026 ] 	Mean test loss of 1 batches: 0.32516828179359436.
+[ Thu Jun 11 11:22:50 2026 ] Best acc: 90.83%
+[ Thu Jun 11 11:22:50 2026 ] Training epoch: 90
+[ Thu Jun 11 11:23:38 2026 ] 	Mean training loss: 3.7781.
+[ Thu Jun 11 11:23:39 2026 ] 	Time consumption: [Data]15%, [Network]85%
+[ Thu Jun 11 11:23:39 2026 ] Eval epoch: 90
+[ Thu Jun 11 11:23:46 2026 ] 	Mean test loss of 1 batches: 0.3321775794029236.
+[ Thu Jun 11 11:23:46 2026 ] Best acc: 90.83%
+[ Thu Jun 11 11:23:46 2026 ] Training epoch: 91
+[ Thu Jun 11 11:25:15 2026 ] 	Mean training loss: 3.7707.
+[ Thu Jun 11 11:25:15 2026 ] 	Time consumption: [Data]16%, [Network]84%
+[ Thu Jun 11 11:25:15 2026 ] Eval epoch: 91
+[ Thu Jun 11 11:25:23 2026 ] 	Mean test loss of 1 batches: 0.32547876238822937.
+[ Thu Jun 11 11:25:23 2026 ] Best acc: 90.83%
+[ Thu Jun 11 11:25:23 2026 ] Training epoch: 92
+[ Thu Jun 11 11:26:12 2026 ] 	Mean training loss: 3.6832.
+[ Thu Jun 11 11:26:12 2026 ] 	Time consumption: [Data]16%, [Network]84%
+[ Thu Jun 11 11:26:12 2026 ] Eval epoch: 92
+[ Thu Jun 11 11:26:18 2026 ] 	Mean test loss of 1 batches: 0.33279937505722046.
+[ Thu Jun 11 11:26:18 2026 ] Best acc: 90.83%
+[ Thu Jun 11 11:26:18 2026 ] Training epoch: 93
+[ Thu Jun 11 11:27:07 2026 ] 	Mean training loss: 3.6151.
+[ Thu Jun 11 11:27:07 2026 ] 	Time consumption: [Data]15%, [Network]84%
+[ Thu Jun 11 11:27:07 2026 ] Eval epoch: 93
+[ Thu Jun 11 11:27:14 2026 ] 	Mean test loss of 1 batches: 0.3246375322341919.
+[ Thu Jun 11 11:27:14 2026 ] Best acc: 90.83%
+[ Thu Jun 11 11:27:14 2026 ] Training epoch: 94
+[ Thu Jun 11 11:28:03 2026 ] 	Mean training loss: 3.5406.
+[ Thu Jun 11 11:28:03 2026 ] 	Time consumption: [Data]17%, [Network]83%
+[ Thu Jun 11 11:28:03 2026 ] Eval epoch: 94
+[ Thu Jun 11 11:28:10 2026 ] 	Mean test loss of 1 batches: 0.3353351354598999.
+[ Thu Jun 11 11:28:11 2026 ] Best acc: 90.83%
+[ Thu Jun 11 11:28:11 2026 ] Training epoch: 95
+[ Thu Jun 11 11:28:59 2026 ] 	Mean training loss: 3.7631.
+[ Thu Jun 11 11:28:59 2026 ] 	Time consumption: [Data]16%, [Network]84%
+[ Thu Jun 11 11:28:59 2026 ] Eval epoch: 95
+[ Thu Jun 11 11:29:06 2026 ] 	Mean test loss of 1 batches: 0.3308037519454956.
+[ Thu Jun 11 11:29:06 2026 ] Best acc: 90.83%
+[ Thu Jun 11 11:29:06 2026 ] Training epoch: 96
+[ Thu Jun 11 11:29:54 2026 ] 	Mean training loss: 3.5484.
+[ Thu Jun 11 11:29:54 2026 ] 	Time consumption: [Data]17%, [Network]83%
+[ Thu Jun 11 11:29:54 2026 ] Eval epoch: 96
+[ Thu Jun 11 11:30:02 2026 ] 	Mean test loss of 1 batches: 0.32989245653152466.
+[ Thu Jun 11 11:30:02 2026 ] Best acc: 90.83%
+[ Thu Jun 11 11:30:02 2026 ] Training epoch: 97
+[ Thu Jun 11 11:30:49 2026 ] 	Mean training loss: 3.6103.
+[ Thu Jun 11 11:30:49 2026 ] 	Time consumption: [Data]16%, [Network]84%
+[ Thu Jun 11 11:30:49 2026 ] Eval epoch: 97
+[ Thu Jun 11 11:30:55 2026 ] 	Mean test loss of 1 batches: 0.3413461446762085.
+[ Thu Jun 11 11:30:55 2026 ] Best acc: 90.83%
+[ Thu Jun 11 11:30:55 2026 ] Training epoch: 98
+[ Thu Jun 11 11:31:43 2026 ] 	Mean training loss: 3.6761.
+[ Thu Jun 11 11:31:43 2026 ] 	Time consumption: [Data]15%, [Network]85%
+[ Thu Jun 11 11:31:43 2026 ] Eval epoch: 98
+[ Thu Jun 11 11:31:50 2026 ] 	Mean test loss of 1 batches: 0.3237172067165375.
+[ Thu Jun 11 11:31:50 2026 ] Best acc: 90.83%
+[ Thu Jun 11 11:31:50 2026 ] Training epoch: 99
+[ Thu Jun 11 11:32:36 2026 ] 	Mean training loss: 3.5391.
+[ Thu Jun 11 11:32:37 2026 ] 	Time consumption: [Data]16%, [Network]84%
+[ Thu Jun 11 11:32:37 2026 ] Eval epoch: 99
+[ Thu Jun 11 11:32:44 2026 ] 	Mean test loss of 1 batches: 0.33150559663772583.
+[ Thu Jun 11 11:32:44 2026 ] Best acc: 90.83%
+[ Thu Jun 11 11:32:44 2026 ] Training epoch: 100
+[ Thu Jun 11 11:33:31 2026 ] 	Mean training loss: 3.5687.
+[ Thu Jun 11 11:33:31 2026 ] 	Time consumption: [Data]16%, [Network]84%
+[ Thu Jun 11 11:33:31 2026 ] Eval epoch: 100
+[ Thu Jun 11 11:33:38 2026 ] 	Mean test loss of 1 batches: 0.32400378584861755.
+[ Thu Jun 11 11:33:38 2026 ] Best acc: 90.83%
+[ Thu Jun 11 11:33:38 2026 ] Training epoch: 101
+[ Thu Jun 11 11:35:04 2026 ] 	Mean training loss: 3.7294.
+[ Thu Jun 11 11:35:04 2026 ] 	Time consumption: [Data]16%, [Network]84%
+[ Thu Jun 11 11:35:04 2026 ] Eval epoch: 101
+[ Thu Jun 11 11:35:11 2026 ] 	Mean test loss of 1 batches: 0.33620190620422363.
+[ Thu Jun 11 11:35:11 2026 ] Best acc: 90.83%
+[ Thu Jun 11 11:35:11 2026 ] Training epoch: 102
+[ Thu Jun 11 11:35:58 2026 ] 	Mean training loss: 3.8548.
+[ Thu Jun 11 11:35:58 2026 ] 	Time consumption: [Data]16%, [Network]83%
+[ Thu Jun 11 11:35:58 2026 ] Eval epoch: 102
+[ Thu Jun 11 11:36:05 2026 ] 	Mean test loss of 1 batches: 0.32993268966674805.
+[ Thu Jun 11 11:36:05 2026 ] Best acc: 90.83%
+[ Thu Jun 11 11:36:05 2026 ] Training epoch: 103
+[ Thu Jun 11 11:36:52 2026 ] 	Mean training loss: 3.7764.
+[ Thu Jun 11 11:36:52 2026 ] 	Time consumption: [Data]16%, [Network]83%
+[ Thu Jun 11 11:36:52 2026 ] Eval epoch: 103
+[ Thu Jun 11 11:36:58 2026 ] 	Mean test loss of 1 batches: 0.3309192955493927.
+[ Thu Jun 11 11:36:58 2026 ] Best acc: 90.83%
+[ Thu Jun 11 11:36:58 2026 ] Training epoch: 104
+[ Thu Jun 11 11:37:46 2026 ] 	Mean training loss: 3.7265.
+[ Thu Jun 11 11:37:46 2026 ] 	Time consumption: [Data]17%, [Network]83%
+[ Thu Jun 11 11:37:46 2026 ] Eval epoch: 104
+[ Thu Jun 11 11:37:53 2026 ] 	Mean test loss of 1 batches: 0.3270343840122223.
+[ Thu Jun 11 11:37:53 2026 ] Best acc: 90.83%
+[ Thu Jun 11 11:37:53 2026 ] Training epoch: 105
+[ Thu Jun 11 11:38:41 2026 ] 	Mean training loss: 3.5583.
+[ Thu Jun 11 11:38:41 2026 ] 	Time consumption: [Data]14%, [Network]85%
+[ Thu Jun 11 11:38:41 2026 ] Eval epoch: 105
+[ Thu Jun 11 11:38:47 2026 ] 	Mean test loss of 1 batches: 0.33200985193252563.
+[ Thu Jun 11 11:38:47 2026 ] Best acc: 90.83%
+[ Thu Jun 11 11:38:47 2026 ] Training epoch: 106
+[ Thu Jun 11 11:39:34 2026 ] 	Mean training loss: 3.3958.
+[ Thu Jun 11 11:39:34 2026 ] 	Time consumption: [Data]15%, [Network]85%
+[ Thu Jun 11 11:39:34 2026 ] Eval epoch: 106
+[ Thu Jun 11 11:39:40 2026 ] 	Mean test loss of 1 batches: 0.3243819773197174.
+[ Thu Jun 11 11:39:40 2026 ] Best acc: 90.83%
+[ Thu Jun 11 11:39:40 2026 ] Training epoch: 107
+[ Thu Jun 11 11:40:28 2026 ] 	Mean training loss: 3.5313.
+[ Thu Jun 11 11:40:28 2026 ] 	Time consumption: [Data]14%, [Network]85%
+[ Thu Jun 11 11:40:28 2026 ] Eval epoch: 107
+[ Thu Jun 11 11:40:35 2026 ] 	Mean test loss of 1 batches: 0.3268098533153534.
+[ Thu Jun 11 11:40:35 2026 ] Best acc: 90.83%
+[ Thu Jun 11 11:40:35 2026 ] Training epoch: 108
+[ Thu Jun 11 11:41:23 2026 ] 	Mean training loss: 3.7163.
+[ Thu Jun 11 11:41:23 2026 ] 	Time consumption: [Data]16%, [Network]84%
+[ Thu Jun 11 11:41:23 2026 ] Eval epoch: 108
+[ Thu Jun 11 11:41:30 2026 ] 	Mean test loss of 1 batches: 0.3279902935028076.
+[ Thu Jun 11 11:41:30 2026 ] Best acc: 90.83%
+[ Thu Jun 11 11:41:30 2026 ] Training epoch: 109
+[ Thu Jun 11 11:42:17 2026 ] 	Mean training loss: 3.6873.
+[ Thu Jun 11 11:42:17 2026 ] 	Time consumption: [Data]17%, [Network]82%
+[ Thu Jun 11 11:42:17 2026 ] Eval epoch: 109
+[ Thu Jun 11 11:42:24 2026 ] 	Mean test loss of 1 batches: 0.32566210627555847.
+[ Thu Jun 11 11:42:24 2026 ] Best acc: 90.83%
+[ Thu Jun 11 11:42:24 2026 ] Training epoch: 110
+[ Thu Jun 11 11:43:11 2026 ] 	Mean training loss: 3.6661.
+[ Thu Jun 11 11:43:11 2026 ] 	Time consumption: [Data]15%, [Network]84%
+[ Thu Jun 11 11:43:11 2026 ] Eval epoch: 110
+[ Thu Jun 11 11:43:18 2026 ] 	Mean test loss of 1 batches: 0.3349960148334503.
+[ Thu Jun 11 11:43:18 2026 ] Best acc: 90.83%
+[ Thu Jun 11 11:43:18 2026 ] Training epoch: 111
+[ Thu Jun 11 11:44:45 2026 ] 	Mean training loss: 3.5086.
+[ Thu Jun 11 11:44:45 2026 ] 	Time consumption: [Data]16%, [Network]84%
+[ Thu Jun 11 11:44:45 2026 ] Eval epoch: 111
+[ Thu Jun 11 11:44:52 2026 ] 	Mean test loss of 1 batches: 0.327203631401062.
+[ Thu Jun 11 11:44:52 2026 ] Best acc: 90.83%
+[ Thu Jun 11 11:44:52 2026 ] Training epoch: 112
+[ Thu Jun 11 11:45:39 2026 ] 	Mean training loss: 3.4977.
+[ Thu Jun 11 11:45:39 2026 ] 	Time consumption: [Data]16%, [Network]84%
+[ Thu Jun 11 11:45:39 2026 ] Eval epoch: 112
+[ Thu Jun 11 11:45:46 2026 ] 	Mean test loss of 1 batches: 0.3333132266998291.
+[ Thu Jun 11 11:45:46 2026 ] Best acc: 90.83%
+[ Thu Jun 11 11:45:46 2026 ] Training epoch: 113
+[ Thu Jun 11 11:46:33 2026 ] 	Mean training loss: 3.7277.
+[ Thu Jun 11 11:46:33 2026 ] 	Time consumption: [Data]15%, [Network]84%
+[ Thu Jun 11 11:46:33 2026 ] Eval epoch: 113
+[ Thu Jun 11 11:46:40 2026 ] 	Mean test loss of 1 batches: 0.3259789049625397.
+[ Thu Jun 11 11:46:40 2026 ] Best acc: 90.83%
+[ Thu Jun 11 11:46:40 2026 ] Training epoch: 114
+[ Thu Jun 11 11:47:27 2026 ] 	Mean training loss: 3.4731.
+[ Thu Jun 11 11:47:27 2026 ] 	Time consumption: [Data]16%, [Network]84%
+[ Thu Jun 11 11:47:27 2026 ] Eval epoch: 114
+[ Thu Jun 11 11:47:34 2026 ] 	Mean test loss of 1 batches: 0.33384206891059875.
+[ Thu Jun 11 11:47:34 2026 ] Best acc: 90.83%
+[ Thu Jun 11 11:47:34 2026 ] Training epoch: 115
+[ Thu Jun 11 11:48:20 2026 ] 	Mean training loss: 3.6252.
+[ Thu Jun 11 11:48:20 2026 ] 	Time consumption: [Data]16%, [Network]84%
+[ Thu Jun 11 11:48:20 2026 ] Eval epoch: 115
+[ Thu Jun 11 11:48:27 2026 ] 	Mean test loss of 1 batches: 0.32773205637931824.
+[ Thu Jun 11 11:48:27 2026 ] Best acc: 90.83%
+[ Thu Jun 11 11:48:27 2026 ] Training epoch: 116
+[ Thu Jun 11 11:49:14 2026 ] 	Mean training loss: 3.7595.
+[ Thu Jun 11 11:49:14 2026 ] 	Time consumption: [Data]16%, [Network]84%
+[ Thu Jun 11 11:49:14 2026 ] Eval epoch: 116
+[ Thu Jun 11 11:49:23 2026 ] 	Mean test loss of 1 batches: 0.3291313052177429.
+[ Thu Jun 11 11:49:23 2026 ] Best acc: 90.83%
+[ Thu Jun 11 11:49:23 2026 ] Training epoch: 117
+[ Thu Jun 11 11:50:10 2026 ] 	Mean training loss: 3.6345.
+[ Thu Jun 11 11:50:10 2026 ] 	Time consumption: [Data]17%, [Network]82%
+[ Thu Jun 11 11:50:10 2026 ] Eval epoch: 117
+[ Thu Jun 11 11:50:17 2026 ] 	Mean test loss of 1 batches: 0.3334571123123169.
+[ Thu Jun 11 11:50:17 2026 ] Best acc: 90.83%
+[ Thu Jun 11 11:50:17 2026 ] Training epoch: 118
+[ Thu Jun 11 11:51:05 2026 ] 	Mean training loss: 3.6743.
+[ Thu Jun 11 11:51:06 2026 ] 	Time consumption: [Data]16%, [Network]84%
+[ Thu Jun 11 11:51:06 2026 ] Eval epoch: 118
+[ Thu Jun 11 11:51:13 2026 ] 	Mean test loss of 1 batches: 0.32782912254333496.
+[ Thu Jun 11 11:51:13 2026 ] Best acc: 90.83%
+[ Thu Jun 11 11:51:13 2026 ] Training epoch: 119
+[ Thu Jun 11 11:52:01 2026 ] 	Mean training loss: 3.4892.
+[ Thu Jun 11 11:52:01 2026 ] 	Time consumption: [Data]17%, [Network]83%
+[ Thu Jun 11 11:52:01 2026 ] Eval epoch: 119
+[ Thu Jun 11 11:52:08 2026 ] 	Mean test loss of 1 batches: 0.32609450817108154.
+[ Thu Jun 11 11:52:08 2026 ] Best acc: 90.83%
+[ Thu Jun 11 11:52:09 2026 ] Training epoch: 120
+[ Thu Jun 11 11:52:56 2026 ] 	Mean training loss: 3.6578.
+[ Thu Jun 11 11:52:56 2026 ] 	Time consumption: [Data]16%, [Network]83%
+[ Thu Jun 11 11:52:56 2026 ] Eval epoch: 120
+[ Thu Jun 11 11:53:03 2026 ] 	Mean test loss of 1 batches: 0.3301132023334503.
+[ Thu Jun 11 11:53:03 2026 ] Best acc: 90.83%
+[ Thu Jun 11 11:53:03 2026 ] Training epoch: 121
+[ Thu Jun 11 11:54:31 2026 ] 	Mean training loss: 3.5861.
+[ Thu Jun 11 11:54:31 2026 ] 	Time consumption: [Data]14%, [Network]85%
+[ Thu Jun 11 11:54:31 2026 ] Eval epoch: 121
+[ Thu Jun 11 11:54:38 2026 ] 	Mean test loss of 1 batches: 0.3336172103881836.
+[ Thu Jun 11 11:54:38 2026 ] Best acc: 90.83%
+[ Thu Jun 11 11:54:38 2026 ] Training epoch: 122
+[ Thu Jun 11 11:55:25 2026 ] 	Mean training loss: 3.6688.
+[ Thu Jun 11 11:55:25 2026 ] 	Time consumption: [Data]15%, [Network]84%
+[ Thu Jun 11 11:55:25 2026 ] Eval epoch: 122
+[ Thu Jun 11 11:55:32 2026 ] 	Mean test loss of 1 batches: 0.3318679630756378.
+[ Thu Jun 11 11:55:32 2026 ] Best acc: 90.83%
+[ Thu Jun 11 11:55:32 2026 ] Training epoch: 123
+[ Thu Jun 11 11:56:20 2026 ] 	Mean training loss: 3.6462.
+[ Thu Jun 11 11:56:20 2026 ] 	Time consumption: [Data]15%, [Network]84%
+[ Thu Jun 11 11:56:20 2026 ] Eval epoch: 123
+[ Thu Jun 11 11:56:27 2026 ] 	Mean test loss of 1 batches: 0.32888299226760864.
+[ Thu Jun 11 11:56:27 2026 ] Best acc: 90.83%
+[ Thu Jun 11 11:56:27 2026 ] Training epoch: 124
+[ Thu Jun 11 11:57:14 2026 ] 	Mean training loss: 3.6911.
+[ Thu Jun 11 11:57:14 2026 ] 	Time consumption: [Data]15%, [Network]85%
+[ Thu Jun 11 11:57:14 2026 ] Eval epoch: 124
+[ Thu Jun 11 11:57:21 2026 ] 	Mean test loss of 1 batches: 0.3305666446685791.
+[ Thu Jun 11 11:57:22 2026 ] Best acc: 90.83%
+[ Thu Jun 11 11:57:22 2026 ] Training epoch: 125
+[ Thu Jun 11 11:58:09 2026 ] 	Mean training loss: 3.8590.
+[ Thu Jun 11 11:58:09 2026 ] 	Time consumption: [Data]16%, [Network]83%
+[ Thu Jun 11 11:58:09 2026 ] Eval epoch: 125
+[ Thu Jun 11 11:58:17 2026 ] 	Mean test loss of 1 batches: 0.3300672173500061.
+[ Thu Jun 11 11:58:17 2026 ] Best acc: 90.83%
+[ Thu Jun 11 11:58:17 2026 ] Training epoch: 126
+[ Thu Jun 11 11:59:04 2026 ] 	Mean training loss: 3.6702.
+[ Thu Jun 11 11:59:04 2026 ] 	Time consumption: [Data]16%, [Network]84%
+[ Thu Jun 11 11:59:04 2026 ] Eval epoch: 126
+[ Thu Jun 11 11:59:12 2026 ] 	Mean test loss of 1 batches: 0.3425697088241577.
+[ Thu Jun 11 11:59:12 2026 ] Best acc: 90.83%
+[ Thu Jun 11 11:59:12 2026 ] Training epoch: 127
+[ Thu Jun 11 11:59:59 2026 ] 	Mean training loss: 3.7276.
+[ Thu Jun 11 11:59:59 2026 ] 	Time consumption: [Data]16%, [Network]84%
+[ Thu Jun 11 11:59:59 2026 ] Eval epoch: 127
+[ Thu Jun 11 12:00:07 2026 ] 	Mean test loss of 1 batches: 0.3288232684135437.
+[ Thu Jun 11 12:00:07 2026 ] Best acc: 90.83%
+[ Thu Jun 11 12:00:07 2026 ] Training epoch: 128
+[ Thu Jun 11 12:00:54 2026 ] 	Mean training loss: 3.7639.
+[ Thu Jun 11 12:00:54 2026 ] 	Time consumption: [Data]15%, [Network]84%
+[ Thu Jun 11 12:00:54 2026 ] Eval epoch: 128
+[ Thu Jun 11 12:01:02 2026 ] 	Mean test loss of 1 batches: 0.32272687554359436.
+[ Thu Jun 11 12:01:02 2026 ] Best acc: 90.83%
+[ Thu Jun 11 12:01:02 2026 ] Training epoch: 129
+[ Thu Jun 11 12:01:49 2026 ] 	Mean training loss: 3.6877.
+[ Thu Jun 11 12:01:49 2026 ] 	Time consumption: [Data]15%, [Network]85%
+[ Thu Jun 11 12:01:49 2026 ] Eval epoch: 129
+[ Thu Jun 11 12:01:56 2026 ] 	Mean test loss of 1 batches: 0.3299655020236969.
+[ Thu Jun 11 12:01:56 2026 ] Best acc: 90.83%
+[ Thu Jun 11 12:01:56 2026 ] Training epoch: 130
+[ Thu Jun 11 12:02:43 2026 ] 	Mean training loss: 3.7525.
+[ Thu Jun 11 12:02:43 2026 ] 	Time consumption: [Data]16%, [Network]84%
+[ Thu Jun 11 12:02:43 2026 ] Eval epoch: 130
+[ Thu Jun 11 12:02:50 2026 ] 	Mean test loss of 1 batches: 0.3268180191516876.
+[ Thu Jun 11 12:02:50 2026 ] Best acc: 90.83%
+[ Thu Jun 11 12:02:50 2026 ] Training epoch: 131
+[ Thu Jun 11 12:04:20 2026 ] 	Mean training loss: 3.7509.
+[ Thu Jun 11 12:04:20 2026 ] 	Time consumption: [Data]17%, [Network]83%
+[ Thu Jun 11 12:04:20 2026 ] Eval epoch: 131
+[ Thu Jun 11 12:04:26 2026 ] 	Mean test loss of 1 batches: 0.33240804076194763.
+[ Thu Jun 11 12:04:27 2026 ] Best acc: 90.83%
+[ Thu Jun 11 12:04:27 2026 ] Training epoch: 132
+[ Thu Jun 11 12:05:16 2026 ] 	Mean training loss: 3.6885.
+[ Thu Jun 11 12:05:16 2026 ] 	Time consumption: [Data]18%, [Network]82%
+[ Thu Jun 11 12:05:16 2026 ] Eval epoch: 132
+[ Thu Jun 11 12:05:23 2026 ] 	Mean test loss of 1 batches: 0.33308467268943787.
+[ Thu Jun 11 12:05:23 2026 ] Best acc: 90.83%
+[ Thu Jun 11 12:05:23 2026 ] Training epoch: 133
+[ Thu Jun 11 12:06:09 2026 ] 	Mean training loss: 3.6865.
+[ Thu Jun 11 12:06:09 2026 ] 	Time consumption: [Data]15%, [Network]85%
+[ Thu Jun 11 12:06:09 2026 ] Eval epoch: 133
+[ Thu Jun 11 12:06:16 2026 ] 	Mean test loss of 1 batches: 0.32720425724983215.
+[ Thu Jun 11 12:06:16 2026 ] Best acc: 90.83%
+[ Thu Jun 11 12:06:16 2026 ] Training epoch: 134
+[ Thu Jun 11 12:07:02 2026 ] 	Mean training loss: 3.8244.
+[ Thu Jun 11 12:07:02 2026 ] 	Time consumption: [Data]14%, [Network]86%
+[ Thu Jun 11 12:07:02 2026 ] Eval epoch: 134
+[ Thu Jun 11 12:07:09 2026 ] 	Mean test loss of 1 batches: 0.3274911940097809.
+[ Thu Jun 11 12:07:09 2026 ] Best acc: 90.83%
+[ Thu Jun 11 12:07:09 2026 ] Training epoch: 135
+[ Thu Jun 11 12:07:57 2026 ] 	Mean training loss: 3.6796.
+[ Thu Jun 11 12:07:57 2026 ] 	Time consumption: [Data]17%, [Network]82%
+[ Thu Jun 11 12:07:57 2026 ] Eval epoch: 135
+[ Thu Jun 11 12:08:04 2026 ] 	Mean test loss of 1 batches: 0.32786238193511963.
+[ Thu Jun 11 12:08:04 2026 ] Best acc: 90.83%
+[ Thu Jun 11 12:08:04 2026 ] Training epoch: 136
+[ Thu Jun 11 12:08:51 2026 ] 	Mean training loss: 3.5180.
+[ Thu Jun 11 12:08:51 2026 ] 	Time consumption: [Data]16%, [Network]83%
+[ Thu Jun 11 12:08:51 2026 ] Eval epoch: 136
+[ Thu Jun 11 12:08:58 2026 ] 	Mean test loss of 1 batches: 0.323528915643692.
+[ Thu Jun 11 12:08:58 2026 ] Best acc: 90.83%
+[ Thu Jun 11 12:08:58 2026 ] Training epoch: 137
+[ Thu Jun 11 12:09:45 2026 ] 	Mean training loss: 3.6493.
+[ Thu Jun 11 12:09:45 2026 ] 	Time consumption: [Data]15%, [Network]85%
+[ Thu Jun 11 12:09:45 2026 ] Eval epoch: 137
+[ Thu Jun 11 12:09:51 2026 ] 	Mean test loss of 1 batches: 0.3226485848426819.
+[ Thu Jun 11 12:09:52 2026 ] Best acc: 90.83%
+[ Thu Jun 11 12:09:52 2026 ] Training epoch: 138
+[ Thu Jun 11 12:10:39 2026 ] 	Mean training loss: 3.6198.
+[ Thu Jun 11 12:10:39 2026 ] 	Time consumption: [Data]17%, [Network]83%
+[ Thu Jun 11 12:10:39 2026 ] Eval epoch: 138
+[ Thu Jun 11 12:10:46 2026 ] 	Mean test loss of 1 batches: 0.33535993099212646.
+[ Thu Jun 11 12:10:46 2026 ] Best acc: 90.83%
+[ Thu Jun 11 12:10:46 2026 ] Training epoch: 139
+[ Thu Jun 11 12:11:32 2026 ] 	Mean training loss: 3.6761.
+[ Thu Jun 11 12:11:32 2026 ] 	Time consumption: [Data]15%, [Network]84%
+[ Thu Jun 11 12:11:32 2026 ] Eval epoch: 139
+[ Thu Jun 11 12:11:39 2026 ] 	Mean test loss of 1 batches: 0.3351789116859436.
+[ Thu Jun 11 12:11:39 2026 ] Best acc: 90.83%
+[ Thu Jun 11 12:11:39 2026 ] Training epoch: 140
+[ Thu Jun 11 12:12:27 2026 ] 	Mean training loss: 3.6347.
+[ Thu Jun 11 12:12:27 2026 ] 	Time consumption: [Data]17%, [Network]83%
+[ Thu Jun 11 12:12:27 2026 ] Eval epoch: 140
+[ Thu Jun 11 12:12:33 2026 ] 	Mean test loss of 1 batches: 0.3325515389442444.
+[ Thu Jun 11 12:12:33 2026 ] Best acc: 90.83%
+[ Thu Jun 11 12:12:34 2026 ] Training epoch: 141
+[ Thu Jun 11 12:13:59 2026 ] 	Mean training loss: 3.8097.
+[ Thu Jun 11 12:13:59 2026 ] 	Time consumption: [Data]16%, [Network]84%
+[ Thu Jun 11 12:13:59 2026 ] Eval epoch: 141
+[ Thu Jun 11 12:14:07 2026 ] 	Mean test loss of 1 batches: 0.32921767234802246.
+[ Thu Jun 11 12:14:07 2026 ] Best acc: 90.83%
+[ Thu Jun 11 12:14:07 2026 ] Training epoch: 142
+[ Thu Jun 11 12:14:54 2026 ] 	Mean training loss: 3.7550.
+[ Thu Jun 11 12:14:54 2026 ] 	Time consumption: [Data]18%, [Network]82%
+[ Thu Jun 11 12:14:54 2026 ] Eval epoch: 142
+[ Thu Jun 11 12:15:01 2026 ] 	Mean test loss of 1 batches: 0.32523050904273987.
+[ Thu Jun 11 12:15:01 2026 ] Best acc: 90.83%
+[ Thu Jun 11 12:15:01 2026 ] Training epoch: 143
+[ Thu Jun 11 12:15:49 2026 ] 	Mean training loss: 3.6121.
+[ Thu Jun 11 12:15:49 2026 ] 	Time consumption: [Data]18%, [Network]81%
+[ Thu Jun 11 12:15:49 2026 ] Eval epoch: 143
+[ Thu Jun 11 12:15:56 2026 ] 	Mean test loss of 1 batches: 0.32680049538612366.
+[ Thu Jun 11 12:15:56 2026 ] Best acc: 90.83%
+[ Thu Jun 11 12:15:56 2026 ] Training epoch: 144
+[ Thu Jun 11 12:16:43 2026 ] 	Mean training loss: 3.6817.
+[ Thu Jun 11 12:16:44 2026 ] 	Time consumption: [Data]17%, [Network]82%
+[ Thu Jun 11 12:16:44 2026 ] Eval epoch: 144
+[ Thu Jun 11 12:16:50 2026 ] 	Mean test loss of 1 batches: 0.32855042815208435.
+[ Thu Jun 11 12:16:50 2026 ] Best acc: 90.83%
+[ Thu Jun 11 12:16:50 2026 ] Training epoch: 145
+[ Thu Jun 11 12:17:37 2026 ] 	Mean training loss: 3.7115.
+[ Thu Jun 11 12:17:37 2026 ] 	Time consumption: [Data]15%, [Network]85%
+[ Thu Jun 11 12:17:37 2026 ] Eval epoch: 145
+[ Thu Jun 11 12:17:44 2026 ] 	Mean test loss of 1 batches: 0.32623058557510376.
+[ Thu Jun 11 12:17:44 2026 ] Best acc: 90.83%
+[ Thu Jun 11 12:17:44 2026 ] Training epoch: 146
+[ Thu Jun 11 12:18:31 2026 ] 	Mean training loss: 3.6910.
+[ Thu Jun 11 12:18:31 2026 ] 	Time consumption: [Data]16%, [Network]84%
+[ Thu Jun 11 12:18:31 2026 ] Eval epoch: 146
+[ Thu Jun 11 12:18:37 2026 ] 	Mean test loss of 1 batches: 0.3316848576068878.
+[ Thu Jun 11 12:18:37 2026 ] Best acc: 90.83%
+[ Thu Jun 11 12:18:37 2026 ] Training epoch: 147
+[ Thu Jun 11 12:19:24 2026 ] 	Mean training loss: 3.6164.
+[ Thu Jun 11 12:19:24 2026 ] 	Time consumption: [Data]14%, [Network]86%
+[ Thu Jun 11 12:19:24 2026 ] Eval epoch: 147
+[ Thu Jun 11 12:19:30 2026 ] 	Mean test loss of 1 batches: 0.33367761969566345.
+[ Thu Jun 11 12:19:30 2026 ] Best acc: 90.83%
+[ Thu Jun 11 12:19:30 2026 ] Training epoch: 148
+[ Thu Jun 11 12:20:18 2026 ] 	Mean training loss: 3.7604.
+[ Thu Jun 11 12:20:18 2026 ] 	Time consumption: [Data]15%, [Network]85%
+[ Thu Jun 11 12:20:18 2026 ] Eval epoch: 148
+[ Thu Jun 11 12:20:25 2026 ] 	Mean test loss of 1 batches: 0.3338271677494049.
+[ Thu Jun 11 12:20:25 2026 ] Best acc: 90.83%
+[ Thu Jun 11 12:20:25 2026 ] Training epoch: 149
+[ Thu Jun 11 12:21:11 2026 ] 	Mean training loss: 3.6969.
+[ Thu Jun 11 12:21:11 2026 ] 	Time consumption: [Data]17%, [Network]83%
+[ Thu Jun 11 12:21:11 2026 ] Eval epoch: 149
+[ Thu Jun 11 12:21:19 2026 ] 	Mean test loss of 1 batches: 0.3340838849544525.
+[ Thu Jun 11 12:21:19 2026 ] Best acc: 90.83%
+[ Thu Jun 11 12:21:19 2026 ] Training epoch: 150
+[ Thu Jun 11 12:22:05 2026 ] 	Mean training loss: 3.7611.
+[ Thu Jun 11 12:22:05 2026 ] 	Time consumption: [Data]16%, [Network]84%
+[ Thu Jun 11 12:22:05 2026 ] Eval epoch: 150
+[ Thu Jun 11 12:22:12 2026 ] 	Mean test loss of 1 batches: 0.3249076008796692.
+[ Thu Jun 11 12:22:12 2026 ] Best acc: 90.83%
+[ Thu Jun 11 12:22:12 2026 ] Training epoch: 151
+[ Thu Jun 11 12:23:39 2026 ] 	Mean training loss: 3.7675.
+[ Thu Jun 11 12:23:39 2026 ] 	Time consumption: [Data]16%, [Network]83%
+[ Thu Jun 11 12:23:39 2026 ] Eval epoch: 151
+[ Thu Jun 11 12:23:46 2026 ] 	Mean test loss of 1 batches: 0.32886984944343567.
+[ Thu Jun 11 12:23:46 2026 ] Best acc: 90.83%
+[ Thu Jun 11 12:23:46 2026 ] Training epoch: 152
+[ Thu Jun 11 12:24:34 2026 ] 	Mean training loss: 3.6234.
+[ Thu Jun 11 12:24:34 2026 ] 	Time consumption: [Data]15%, [Network]85%
+[ Thu Jun 11 12:24:34 2026 ] Eval epoch: 152
+[ Thu Jun 11 12:24:41 2026 ] 	Mean test loss of 1 batches: 0.3327755033969879.
+[ Thu Jun 11 12:24:41 2026 ] Best acc: 90.83%
+[ Thu Jun 11 12:24:41 2026 ] Training epoch: 153
+[ Thu Jun 11 12:25:27 2026 ] 	Mean training loss: 3.5279.
+[ Thu Jun 11 12:25:27 2026 ] 	Time consumption: [Data]16%, [Network]84%
+[ Thu Jun 11 12:25:27 2026 ] Eval epoch: 153
+[ Thu Jun 11 12:25:34 2026 ] 	Mean test loss of 1 batches: 0.3307327628135681.
+[ Thu Jun 11 12:25:34 2026 ] Best acc: 90.83%
+[ Thu Jun 11 12:25:34 2026 ] Training epoch: 154
+[ Thu Jun 11 12:26:21 2026 ] 	Mean training loss: 3.6574.
+[ Thu Jun 11 12:26:21 2026 ] 	Time consumption: [Data]14%, [Network]85%
+[ Thu Jun 11 12:26:21 2026 ] Eval epoch: 154
+[ Thu Jun 11 12:26:29 2026 ] 	Mean test loss of 1 batches: 0.33223047852516174.
+[ Thu Jun 11 12:26:29 2026 ] Best acc: 90.83%
+[ Thu Jun 11 12:26:29 2026 ] Training epoch: 155
+[ Thu Jun 11 12:27:15 2026 ] 	Mean training loss: 3.6904.
+[ Thu Jun 11 12:27:15 2026 ] 	Time consumption: [Data]17%, [Network]83%
+[ Thu Jun 11 12:27:15 2026 ] Eval epoch: 155
+[ Thu Jun 11 12:27:22 2026 ] 	Mean test loss of 1 batches: 0.32977432012557983.
+[ Thu Jun 11 12:27:22 2026 ] Best acc: 90.83%
+[ Thu Jun 11 12:27:22 2026 ] Training epoch: 156
+[ Thu Jun 11 12:28:07 2026 ] 	Mean training loss: 3.7426.
+[ Thu Jun 11 12:28:07 2026 ] 	Time consumption: [Data]15%, [Network]85%
+[ Thu Jun 11 12:28:07 2026 ] Eval epoch: 156
+[ Thu Jun 11 12:28:14 2026 ] 	Mean test loss of 1 batches: 0.33482927083969116.
+[ Thu Jun 11 12:28:14 2026 ] Best acc: 90.83%
+[ Thu Jun 11 12:28:14 2026 ] Training epoch: 157
+[ Thu Jun 11 12:29:03 2026 ] 	Mean training loss: 3.6967.
+[ Thu Jun 11 12:29:03 2026 ] 	Time consumption: [Data]15%, [Network]84%
+[ Thu Jun 11 12:29:03 2026 ] Eval epoch: 157
+[ Thu Jun 11 12:29:10 2026 ] 	Mean test loss of 1 batches: 0.32383421063423157.
+[ Thu Jun 11 12:29:10 2026 ] Best acc: 90.83%
+[ Thu Jun 11 12:29:10 2026 ] Training epoch: 158
+[ Thu Jun 11 12:29:57 2026 ] 	Mean training loss: 3.7111.
+[ Thu Jun 11 12:29:57 2026 ] 	Time consumption: [Data]15%, [Network]85%
+[ Thu Jun 11 12:29:57 2026 ] Eval epoch: 158
+[ Thu Jun 11 12:30:04 2026 ] 	Mean test loss of 1 batches: 0.3310922086238861.
+[ Thu Jun 11 12:30:04 2026 ] Best acc: 90.83%
+[ Thu Jun 11 12:30:04 2026 ] Training epoch: 159
+[ Thu Jun 11 12:30:50 2026 ] 	Mean training loss: 3.6490.
+[ Thu Jun 11 12:30:50 2026 ] 	Time consumption: [Data]15%, [Network]84%
+[ Thu Jun 11 12:30:50 2026 ] Eval epoch: 159
+[ Thu Jun 11 12:30:57 2026 ] 	Mean test loss of 1 batches: 0.330732524394989.
+[ Thu Jun 11 12:30:57 2026 ] Best acc: 90.83%
+[ Thu Jun 11 12:30:57 2026 ] Training epoch: 160
+[ Thu Jun 11 12:31:43 2026 ] 	Mean training loss: 3.6283.
+[ Thu Jun 11 12:31:43 2026 ] 	Time consumption: [Data]16%, [Network]84%
+[ Thu Jun 11 12:31:43 2026 ] Eval epoch: 160
+[ Thu Jun 11 12:31:50 2026 ] 	Mean test loss of 1 batches: 0.3324684798717499.
+[ Thu Jun 11 12:31:50 2026 ] Best acc: 90.83%
+[ Thu Jun 11 12:31:51 2026 ] Training epoch: 161
+[ Thu Jun 11 12:33:14 2026 ] 	Mean training loss: 3.7155.
+[ Thu Jun 11 12:33:14 2026 ] 	Time consumption: [Data]16%, [Network]84%
+[ Thu Jun 11 12:33:14 2026 ] Eval epoch: 161
+[ Thu Jun 11 12:33:22 2026 ] 	Mean test loss of 1 batches: 0.332978755235672.
+[ Thu Jun 11 12:33:22 2026 ] Best acc: 90.83%
+[ Thu Jun 11 12:33:22 2026 ] Training epoch: 162
+[ Thu Jun 11 12:34:10 2026 ] 	Mean training loss: 3.5943.
+[ Thu Jun 11 12:34:10 2026 ] 	Time consumption: [Data]16%, [Network]84%
+[ Thu Jun 11 12:34:10 2026 ] Eval epoch: 162
+[ Thu Jun 11 12:34:16 2026 ] 	Mean test loss of 1 batches: 0.33903807401657104.
+[ Thu Jun 11 12:34:16 2026 ] Best acc: 90.83%
+[ Thu Jun 11 12:34:16 2026 ] Training epoch: 163
+[ Thu Jun 11 12:35:03 2026 ] 	Mean training loss: 3.7719.
+[ Thu Jun 11 12:35:03 2026 ] 	Time consumption: [Data]15%, [Network]84%
+[ Thu Jun 11 12:35:03 2026 ] Eval epoch: 163
+[ Thu Jun 11 12:35:10 2026 ] 	Mean test loss of 1 batches: 0.3286895453929901.
+[ Thu Jun 11 12:35:10 2026 ] Best acc: 90.83%
+[ Thu Jun 11 12:35:10 2026 ] Training epoch: 164
+[ Thu Jun 11 12:35:57 2026 ] 	Mean training loss: 3.7527.
+[ Thu Jun 11 12:35:57 2026 ] 	Time consumption: [Data]15%, [Network]85%
+[ Thu Jun 11 12:35:57 2026 ] Eval epoch: 164
+[ Thu Jun 11 12:36:05 2026 ] 	Mean test loss of 1 batches: 0.32461947202682495.
+[ Thu Jun 11 12:36:05 2026 ] Best acc: 91.74%
+[ Thu Jun 11 12:36:05 2026 ] Training epoch: 165
+[ Thu Jun 11 12:36:54 2026 ] 	Mean training loss: 3.5478.
+[ Thu Jun 11 12:36:54 2026 ] 	Time consumption: [Data]15%, [Network]84%
+[ Thu Jun 11 12:36:54 2026 ] Eval epoch: 165
+[ Thu Jun 11 12:37:01 2026 ] 	Mean test loss of 1 batches: 0.3249068856239319.
+[ Thu Jun 11 12:37:01 2026 ] Best acc: 91.74%
+[ Thu Jun 11 12:37:01 2026 ] Training epoch: 166
+[ Thu Jun 11 12:37:47 2026 ] 	Mean training loss: 3.8000.
+[ Thu Jun 11 12:37:47 2026 ] 	Time consumption: [Data]16%, [Network]83%
+[ Thu Jun 11 12:37:47 2026 ] Eval epoch: 166
+[ Thu Jun 11 12:37:55 2026 ] 	Mean test loss of 1 batches: 0.32858842611312866.
+[ Thu Jun 11 12:37:55 2026 ] Best acc: 91.74%
+[ Thu Jun 11 12:37:55 2026 ] Training epoch: 167
+[ Thu Jun 11 12:38:42 2026 ] 	Mean training loss: 3.7701.
+[ Thu Jun 11 12:38:42 2026 ] 	Time consumption: [Data]15%, [Network]85%
+[ Thu Jun 11 12:38:42 2026 ] Eval epoch: 167
+[ Thu Jun 11 12:38:49 2026 ] 	Mean test loss of 1 batches: 0.32522374391555786.
+[ Thu Jun 11 12:38:49 2026 ] Best acc: 91.74%
+[ Thu Jun 11 12:38:49 2026 ] Training epoch: 168
+[ Thu Jun 11 12:39:35 2026 ] 	Mean training loss: 3.6356.
+[ Thu Jun 11 12:39:35 2026 ] 	Time consumption: [Data]14%, [Network]85%
+[ Thu Jun 11 12:39:35 2026 ] Eval epoch: 168
+[ Thu Jun 11 12:39:42 2026 ] 	Mean test loss of 1 batches: 0.3249509334564209.
+[ Thu Jun 11 12:39:42 2026 ] Best acc: 91.74%
+[ Thu Jun 11 12:39:42 2026 ] Training epoch: 169
+[ Thu Jun 11 12:40:29 2026 ] 	Mean training loss: 3.3964.
+[ Thu Jun 11 12:40:29 2026 ] 	Time consumption: [Data]17%, [Network]83%
+[ Thu Jun 11 12:40:29 2026 ] Eval epoch: 169
+[ Thu Jun 11 12:40:36 2026 ] 	Mean test loss of 1 batches: 0.32181304693222046.
+[ Thu Jun 11 12:40:36 2026 ] Best acc: 91.74%
+[ Thu Jun 11 12:40:36 2026 ] Training epoch: 170
+[ Thu Jun 11 12:41:23 2026 ] 	Mean training loss: 3.5124.
+[ Thu Jun 11 12:41:23 2026 ] 	Time consumption: [Data]16%, [Network]83%
+[ Thu Jun 11 12:41:23 2026 ] Eval epoch: 170
+[ Thu Jun 11 12:41:29 2026 ] 	Mean test loss of 1 batches: 0.331981897354126.
+[ Thu Jun 11 12:41:29 2026 ] Best acc: 91.74%
+[ Thu Jun 11 12:41:29 2026 ] Training epoch: 171
+[ Thu Jun 11 12:42:55 2026 ] 	Mean training loss: 3.5994.
+[ Thu Jun 11 12:42:55 2026 ] 	Time consumption: [Data]17%, [Network]83%
+[ Thu Jun 11 12:42:55 2026 ] Eval epoch: 171
+[ Thu Jun 11 12:43:02 2026 ] 	Mean test loss of 1 batches: 0.33946460485458374.
+[ Thu Jun 11 12:43:02 2026 ] Best acc: 91.74%
+[ Thu Jun 11 12:43:02 2026 ] Training epoch: 172
+[ Thu Jun 11 12:43:48 2026 ] 	Mean training loss: 3.7532.
+[ Thu Jun 11 12:43:48 2026 ] 	Time consumption: [Data]14%, [Network]85%
+[ Thu Jun 11 12:43:48 2026 ] Eval epoch: 172
+[ Thu Jun 11 12:43:55 2026 ] 	Mean test loss of 1 batches: 0.3291153311729431.
+[ Thu Jun 11 12:43:55 2026 ] Best acc: 91.74%
+[ Thu Jun 11 12:43:55 2026 ] Training epoch: 173
+[ Thu Jun 11 12:44:41 2026 ] 	Mean training loss: 3.6616.
+[ Thu Jun 11 12:44:41 2026 ] 	Time consumption: [Data]15%, [Network]84%
+[ Thu Jun 11 12:44:41 2026 ] Eval epoch: 173
+[ Thu Jun 11 12:44:48 2026 ] 	Mean test loss of 1 batches: 0.33146876096725464.
+[ Thu Jun 11 12:44:48 2026 ] Best acc: 91.74%
+[ Thu Jun 11 12:44:49 2026 ] Training epoch: 174
+[ Thu Jun 11 12:45:35 2026 ] 	Mean training loss: 3.7182.
+[ Thu Jun 11 12:45:35 2026 ] 	Time consumption: [Data]15%, [Network]85%
+[ Thu Jun 11 12:45:35 2026 ] Eval epoch: 174
+[ Thu Jun 11 12:45:42 2026 ] 	Mean test loss of 1 batches: 0.3364903926849365.
+[ Thu Jun 11 12:45:43 2026 ] Best acc: 91.74%
+[ Thu Jun 11 12:45:43 2026 ] Training epoch: 175
+[ Thu Jun 11 12:46:29 2026 ] 	Mean training loss: 3.6820.
+[ Thu Jun 11 12:46:29 2026 ] 	Time consumption: [Data]14%, [Network]86%
+[ Thu Jun 11 12:46:29 2026 ] Eval epoch: 175
+[ Thu Jun 11 12:46:36 2026 ] 	Mean test loss of 1 batches: 0.32602497935295105.
+[ Thu Jun 11 12:46:36 2026 ] Best acc: 91.74%
+[ Thu Jun 11 12:46:36 2026 ] best accuracy: 0.9174311757087708
